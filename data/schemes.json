@@ -1,0 +1,1120 @@
+[
+  {
+    "id": "senior-citizen-allowance",
+    "name": {
+      "en": "Senior Citizen Allowance",
+      "ne": "ज्येष्ठ नागरिक भत्ता"
+    },
+    "simple_name": {
+      "en": "Monthly Money for Elders (60+)",
+      "ne": "६० वर्ष नाघेका ज्येष्ठ नागरिकको मासिक भत्ता"
+    },
+    "category": "pension",
+    "government_level": "federal",
+    "province_coverage": "All Nepal (7 Provinces)",
+    "target_beneficiaries": {
+      "en": "Nepali citizens aged 60 and above (standard threshold varies by ward/category under Social Security Act)",
+      "ne": "६० वर्ष र सोभन्दा माथिका नेपाली नागरिक"
+    },
+    "description": {
+      "en": "Monthly social security cash allowance from the Government of Nepal for citizens aged 60 and above to support living and dignity expenses.",
+      "ne": "६० वर्ष र सोभन्दा माथिका नेपाली नागरिकको जीवनयापन र सम्मानका लागि नेपाल सरकारबाट दिइने मासिक सामाजिक सुरक्षा भत्ता।"
+    },
+    "benefit_amount": 1500,
+    "benefit_period": "monthly",
+    "payment_frequency": {
+      "en": "Paid quarterly into bank account (calculated monthly)",
+      "ne": "मासिक दरमा गणना भई प्रत्येक चौमासिकमा बैंक खातामा भुक्तानी"
+    },
+    "duration": {
+      "en": "Lifetime (renewed yearly in Shrawan)",
+      "ne": "आजीवन (हरेक वर्ष साउन महिनामा नवीकरण)"
+    },
+    "criteria": {
+      "min_age": 60
+    },
+    "required_document_types": ["citizenship_id", "dob_proof", "bank_passbook"],
+    "documents": {
+      "en": [
+        "Original and copy of Nepali Citizenship Certificate",
+        "2 recent passport-size photographs",
+        "Active bank account passbook or account number",
+        "Completed Ward Social Security Registration Form (Form 12)"
+      ],
+      "ne": [
+        "नेपाली नागरिकता प्रमाणपत्रको सक्कल र प्रतिलिपि",
+        "हालसालै खिचेको २ प्रति पासपोर्ट साइजको फोटो",
+        "बैंक खाताको पासबुक वा खाता नम्बर विवरण",
+        "वडा सामाजिक सुरक्षा दर्ता फारम (फारम १२)"
+      ]
+    },
+    "application_steps": {
+      "en": [
+        "Visit your local Ward Office with your citizenship certificate and photos.",
+        "Ask the Social Security desk for Form 12 (Senior Citizen Allowance Registration).",
+        "Submit the pre-filled form along with your bank account copy.",
+        "Collect your registration receipt with your Social Security ID number.",
+        "Money is deposited directly into your bank account every trimester."
+      ],
+      "ne": [
+        "आफ्नो नागरिकता र फोटो लिएर नजिकको वडा कार्यालयमा जानुहोस्।",
+        "सामाजिक सुरक्षा डेस्कमा ज्येष्ठ नागरिक भत्ता दर्ता फारम (फारम १२) बुझाउनुहोस्।",
+        "बैंक खाताको विवरण र कागजात संलग्न गरी फारम दर्ता गर्नुहोस्।",
+        "सामाजिक सुरक्षा परिचयपत्र र रसिद लिनुहोस्।",
+        "तपाईंको बैंक खातामा प्रत्येक चौमासिकमा रकम जम्मा हुनेछ।"
+      ]
+    },
+    "grievance_steps": {
+      "en": [
+        "If denied at the Ward desk, request a written reason from the Ward Secretary.",
+        "File a complaint with the Rural/Municipal Executive Social Security Committee within 15 days.",
+        "Call the Ministry of Home Affairs / Department of National ID toll-free helpline 1140."
+      ],
+      "ne": [
+        "वडाबाट अस्वीकृत भएमा वडा सचिवसँग लिखित कारण माग गर्नुहोस्।",
+        "१५ दिनभित्र गाउँपालिका वा नगरपालिकाको सामाजिक सुरक्षा समितिमा उजुरी दिनुहोस्।",
+        "राष्ट्रिय परिचयपत्र तथा पञ्जीकरण विभागको टोल-फ्री नम्बर ११४० मा फोन गर्नुहोस्।"
+      ]
+    },
+    "form_name": "Social Security Form 12 (Senior Citizen)",
+    "helpline": "1140",
+    "official_source": "Department of National ID and Civil Registration (DoNIDCR)",
+    "official_url": "https://donidcr.gov.np",
+    "last_verified_date": "2026-07-15",
+    "is_verified": true,
+    "active": true,
+    "incompatible_with": ["widow-pension", "disability-allowance"]
+  },
+  {
+    "id": "widow-pension",
+    "name": {
+      "en": "Widow Pension Allowance",
+      "ne": "विधवा महिला सामाजिक सुरक्षा भत्ता"
+    },
+    "simple_name": {
+      "en": "Monthly Support for Widows",
+      "ne": "एकल (विधवा) महिलाका लागि मासिक भत्ता"
+    },
+    "category": "pension",
+    "government_level": "federal",
+    "province_coverage": "All Nepal (7 Provinces)",
+    "target_beneficiaries": {
+      "en": "Widowed Nepali women who have registered their spouse's death",
+      "ne": "श्रीमान् गुमाएका तथा मृत्यु दर्ता भएका विधवा नेपाली महिलाहरू"
+    },
+    "description": {
+      "en": "Direct monthly financial support provided by Nepal's Social Security Act for widowed women who have lost their spouse.",
+      "ne": "श्रीमान् गुमाएका विधवा महिलाहरूको आर्थिक सुरक्षाका लागि नेपाल सरकारको सामाजिक सुरक्षा ऐनअन्तर्गत दिइने मासिक भत्ता।"
+    },
+    "benefit_amount": 1000,
+    "benefit_period": "monthly",
+    "payment_frequency": {
+      "en": "Paid quarterly into bank account (calculated monthly)",
+      "ne": "मासिक दरमा गणना भई प्रत्येक चौमासिकमा बैंक खातामा भुक्तानी"
+    },
+    "duration": {
+      "en": "Ongoing while unmarried (renewed yearly)",
+      "ne": "निरन्तर (हरेक वर्ष नवीकरण)"
+    },
+    "criteria": {
+      "gender": ["female"],
+      "marital_status": ["widowed"]
+    },
+    "required_document_types": ["citizenship_id", "spouse_death_certificate", "bank_passbook"],
+    "documents": {
+      "en": [
+        "Nepali Citizenship Certificate copy",
+        "Husband's Death Registration Certificate from Ward Office",
+        "Marriage Registration Certificate or Ward relationship verification",
+        "2 passport-size photos and bank account details"
+      ],
+      "ne": [
+        "नेपाली नागरिकता प्रमाणपत्रको प्रतिलिपि",
+        "वडा कार्यालयबाट जारी श्रीमान्‌को मृत्यु दर्ता प्रमाणपत्र",
+        "विवाह दर्ता वा वडाको नाता प्रमाणित पत्र",
+        "२ प्रति फोटो र बैंक खाता विवरण"
+      ]
+    },
+    "application_steps": {
+      "en": [
+        "Ensure your husband's death is registered at your Ward Office.",
+        "Take your citizenship, death certificate, and bank passbook to the Ward Office.",
+        "Submit the Widow Allowance Form (Form 14) at the Social Security counter.",
+        "Keep the stamped acknowledgment slip and verify your bank SMS alerts."
+      ],
+      "ne": [
+        "वडा कार्यालयमा श्रीमान्‌को मृत्यु दर्ता भएको यकिन गर्नुहोस्।",
+        "नागरिकता, मृत्यु दर्ता प्रमाणपत्र र बैंक पासबुक लिएर वडा कार्यालय जानुहोस्।",
+        "सामाजिक सुरक्षा डेस्कमा विधवा भत्ता फारम (फारम १४) बुझाउनुहोस्।",
+        "छाप लगाएको दर्ता रसिद सुरक्षित राख्नुहोस्।"
+      ]
+    },
+    "grievance_steps": {
+      "en": [
+        "Show your Ward death registration slip to the Municipality Chief Administrative Officer.",
+        "Contact the District Administration Office (DAO) Women & Social Desk.",
+        "Call the National Women Commission helpline 1145 for free legal guidance."
+      ],
+      "ne": [
+        "मृत्यु दर्ताको प्रमाणसहित नगरपालिकाको प्रमुख प्रशासकीय अधिकृतसमक्ष निवेदन दिनुहोस्।",
+        "जिल्ला प्रशासन कार्यालयको महिला तथा सामाजिक डेस्कमा सम्पर्क गर्नुहोस्।",
+        "राष्ट्रिय महिला आयोगको निःशुल्क हेल्पलाइन ११४५ मा फोन गर्नुहोस्।"
+      ]
+    },
+    "form_name": "Social Security Form 14 (Widow Pension)",
+    "helpline": "1145",
+    "official_source": "Department of National ID and Civil Registration (DoNIDCR)",
+    "official_url": "https://donidcr.gov.np",
+    "last_verified_date": "2026-07-15",
+    "is_verified": true,
+    "active": true,
+    "incompatible_with": ["senior-citizen-allowance", "disability-allowance"]
+  },
+  {
+    "id": "single-women-allowance",
+    "name": {
+      "en": "Single Women Living Support Allowance",
+      "ne": "असहाय एकल महिला जीवनयापन भत्ता"
+    },
+    "simple_name": {
+      "en": "Extra Support for Low-Income Single Women",
+      "ne": "न्यून आय भएका एकल महिलाका लागि थप सहयोग भत्ता"
+    },
+    "category": "pension",
+    "government_level": "federal",
+    "province_coverage": "All Nepal (7 Provinces)",
+    "target_beneficiaries": {
+      "en": "Low-income unmarried, widowed, or divorced women managing independent households",
+      "ne": "न्यून आय भएका अविवाहित, विधवा वा सम्बन्धविच्छेद भएका एकल महिलाहरू"
+    },
+    "description": {
+      "en": "Additional municipal and federal living stipend for low-income single, widowed, or divorced women managing households independently.",
+      "ne": "आफैं घर चलाउने न्यून आय भएका एकल, विधवा वा सम्बन्धविच्छेद भएका महिलाका लागि थप मासिक सहयोग भत्ता।"
+    },
+    "benefit_amount": 800,
+    "benefit_period": "monthly",
+    "payment_frequency": {
+      "en": "Monthly stipend disbursed through Municipality Women Desk",
+      "ne": "नगरपालिका महिला शाखामार्फत मासिक रूपमा वितरण"
+    },
+    "duration": {
+      "en": "Annual renewal at Municipality Social Desk",
+      "ne": "वार्षिक नवीकरण (नगरपालिका सामाजिक शाखा)"
+    },
+    "criteria": {
+      "gender": ["female"],
+      "marital_status": ["widowed", "single", "separated", "divorced"],
+      "max_monthly_income": 15000
+    },
+    "required_document_types": ["citizenship_id", "income_or_ward_letter", "bank_passbook"],
+    "documents": {
+      "en": [
+        "Nepali Citizenship Certificate copy",
+        "Ward income & single-woman living verification letter",
+        "Bank account number in applicant's name",
+        "1 passport-size photograph"
+      ],
+      "ne": [
+        "नेपाली नागरिकता प्रमाणपत्रको प्रतिलिपि",
+        "वडाको न्यून आय तथा एकल महिला प्रमाणित सिफारिस पत्र",
+        "आवेदककै नामको बैंक खाता नम्बर",
+        "१ प्रति पासपोर्ट साइजको फोटो"
+      ]
+    },
+    "application_steps": {
+      "en": [
+        "Request a low-income & single-woman recommendation letter from your Ward Chair.",
+        "Attach your citizenship copy and bank details to Form SW-03.",
+        "Submit the packet to your Municipality Women & Children Development Section.",
+        "Receive confirmation notice within 15 working days."
+      ],
+      "ne": [
+        "वडा अध्यक्षबाट न्यून आय र एकल महिला सिफारिस पत्र लिनुहोस्।",
+        "नागरिकता र बैंक विवरणसहित फारम SW-03 मा संलग्न गर्नुहोस्।",
+        "नगरपालिकाको महिला तथा बालबालिका शाखामा निवेदन बुझाउनुहोस्।",
+        "१५ कार्यदिनभित्र वडा वा आधिकारिक सूचना मार्फत स्वीकृतिको जानकारी प्राप्त गर्नुहोस्।"
+      ]
+    },
+    "grievance_steps": {
+      "en": [
+        "Ask the Municipality Women & Children Section officer for a written review.",
+        "Appeal to the Deputy Mayor / Judicial Committee at your Municipality office."
+      ],
+      "ne": [
+        "नगरपालिकाको महिला विकास शाखामा लिखित पुनरावलोकन निवेदन दिनुहोस्।",
+        "नगरपालिकाको उपप्रमुख तथा न्यायिक समितिमा उजुरी पेस गर्नुहोस्।"
+      ]
+    },
+    "form_name": "Municipal Form SW-03 (Single Women Support)",
+    "helpline": "1145",
+    "official_source": "Ministry of Women, Children and Senior Citizens",
+    "official_url": "https://mowcsc.gov.np",
+    "last_verified_date": "2026-07-15",
+    "is_verified": true,
+    "active": true
+  },
+  {
+    "id": "health-insurance-subsidy",
+    "name": {
+      "en": "National Health Insurance Premium Subsidy",
+      "ne": "स्वास्थ्य बीमा प्रिमियम अनुदान (निःशुल्क उपचार सहयोग)"
+    },
+    "simple_name": {
+      "en": "Free Hospital & Medicine Coverage (Up to NPR 100,000)",
+      "ne": "निःशुल्क स्वास्थ्य बीमा र अस्पताल उपचार सहयोग"
+    },
+    "category": "health",
+    "government_level": "federal",
+    "province_coverage": "All Nepal (7 Provinces)",
+    "target_beneficiaries": {
+      "en": "Low-income households needing subsidized annual Health Insurance Board enrollment",
+      "ne": "न्यून आय भएका परिवार तथा विपन्न नागरिकहरू"
+    },
+    "description": {
+      "en": "Full subsidy of the annual Health Insurance Board premium for low-income households, covering up to NPR 100,000 in hospital care and medicines.",
+      "ne": "न्यून आय भएका परिवारका लागि वार्षिक स्वास्थ्य बीमा शुल्कमा पूर्ण अनुदान, जसबाट रु. १,००,००० सम्मको निःशुल्क उपचार पाइन्छ।"
+    },
+    "benefit_amount": 6000,
+    "benefit_period": "annual",
+    "payment_frequency": {
+      "en": "Annual premium waiver (paid directly to Health Insurance Board)",
+      "ne": "वार्षिक बीमा शुल्क छुट (स्वास्थ्य बीमा बोर्डमा सिधै समायोजन)"
+    },
+    "duration": {
+      "en": "1 year (renewable annually)",
+      "ne": "१ वर्ष (हरेक वर्ष नवीकरण योग्य)"
+    },
+    "criteria": {
+      "max_monthly_income": 15000
+    },
+    "required_document_types": ["citizenship_id", "income_or_ward_letter"],
+    "documents": {
+      "en": [
+        "Nepali Citizenship Certificate of household head",
+        "Ward Low-Income Recommendation Letter",
+        "1 passport-size photo of each insured member"
+      ],
+      "ne": [
+        "परिवार मुलीको नेपाली नागरिकता प्रमाणपत्र",
+        "वडा कार्यालयको विपन्न / न्यून आय सिफारिस पत्र",
+        "सदस्यहरूको १-१ प्रति पासपोर्ट साइजको फोटो"
+      ]
+    },
+    "application_steps": {
+      "en": [
+        "Get a low-income verification letter from your Ward Office.",
+        "Meet the Health Insurance Board Enrollment Assistant in your ward.",
+        "Present your pre-filled form and citizenship to receive your Health Insurance Card.",
+        "Use the card at any government or listed community hospital for free care."
+      ],
+      "ne": [
+        "वडा कार्यालयबाट विपन्न वा न्यून आय सिफारिस पत्र बनाउनुहोस्।",
+        "आफ्नो वडामा खटिएका स्वास्थ्य बीमा दर्ता सहयोगीलाई भेट्नुहोस्।",
+        "भरिएको फारम र नागरिकता देखाई स्वास्थ्य बीमा परिचयपत्र लिनुहोस्।",
+        "तोकिएका सरकारी वा सामुदायिक अस्पतालमा कार्ड देखाएर निःशुल्क उपचार लिनुहोस्।"
+      ]
+    },
+    "grievance_steps": {
+      "en": [
+        "Contact your District Health Insurance Board office if your card is inactive.",
+        "Call the Health Insurance Board toll-free helpline 16600111224."
+      ],
+      "ne": [
+        "बीमा कार्ड सक्रिय नभएमा जिल्ला स्वास्थ्य बीमा कार्यालयमा सम्पर्क गर्नुहोस्।",
+        "स्वास्थ्य बीमा बोर्डको टोल-फ्री नम्बर १६६००१११२२४ मा फोन गर्नुहोस्।"
+      ]
+    },
+    "form_name": "HIB Enrollment Form H-01",
+    "helpline": "16600111224",
+    "official_source": "Health Insurance Board Nepal",
+    "official_url": "https://hib.gov.np",
+    "last_verified_date": "2026-07-15",
+    "is_verified": true,
+    "active": true
+  },
+  {
+    "id": "disability-allowance",
+    "name": {
+      "en": "Disability Social Security Allowance",
+      "ne": "अपाङ्गता सामाजिक सुरक्षा भत्ता"
+    },
+    "simple_name": {
+      "en": "Monthly Allowance for Persons with Disability",
+      "ne": "अपाङ्गता भएका व्यक्तिहरूका लागि मासिक भत्ता"
+    },
+    "category": "disability",
+    "government_level": "federal",
+    "province_coverage": "All Nepal (7 Provinces)",
+    "target_beneficiaries": {
+      "en": "Citizens holding Red (Class A) or Blue (Class B) Disability Identity Card",
+      "ne": "रातो (क वर्ग) वा नीलो (ख वर्ग) अपाङ्गता परिचयपत्र प्राप्त नागरिक"
+    },
+    "description": {
+      "en": "Monthly allowance for Nepali citizens holding a Red (Profound) or Blue (Severe) Disability Identity Card to assist with care and mobility.",
+      "ne": "रातो वा नीलो अपाङ्गता परिचयपत्र प्राप्त नेपाली नागरिकहरूको हेरचाह र सहज जीवनयापनका लागि दिइने मासिक भत्ता।"
+    },
+    "benefit_amount": 2128,
+    "benefit_period": "monthly",
+    "payment_frequency": {
+      "en": "Paid quarterly into bank account (calculated monthly)",
+      "ne": "मासिक दरमा गणना भई प्रत्येक चौमासिकमा बैंक खातामा भुक्तानी"
+    },
+    "duration": {
+      "en": "Lifetime / valid while card is active",
+      "ne": "परिचयपत्र कायम रहेसम्म आजीवन"
+    },
+    "criteria": {
+      "disability_required": true
+    },
+    "required_document_types": ["citizenship_id", "disability_card", "bank_passbook"],
+    "documents": {
+      "en": [
+        "Red or Blue Disability Identity Card from Municipality",
+        "Nepali Citizenship Certificate or Birth Registration (for minors)",
+        "2 passport-size photographs and bank account number"
+      ],
+      "ne": [
+        "नगरपालिकाबाट जारी रातो वा नीलो अपाङ्गता परिचयपत्र",
+        "नेपाली नागरिकता प्रमाणपत्र वा जन्म दर्ता",
+        "२ प्रति फोटो र बैंक खाता नम्बर"
+      ]
+    },
+    "application_steps": {
+      "en": [
+        "Obtain your Disability ID Card from your Municipality Health/Social desk.",
+        "Visit your Ward Office with the Disability Card and citizenship.",
+        "Submit Social Security Form 15 and collect your bank registration receipt."
+      ],
+      "ne": [
+        "नगरपालिकाबाट अपाङ्गता परिचयपत्र प्राप्त गर्नुहोस्।",
+        "परिचयपत्र र नागरिकता लिएर वडा कार्यालय जानुहोस्।",
+        "सामाजिक सुरक्षा फारम १५ बुझाई दर्ता रसिद लिनुहोस्।"
+      ]
+    },
+    "grievance_steps": {
+      "en": [
+        "Request a medical re-assessment from the Municipality Disability Coordination Committee.",
+        "Call the Social Security helpline 1140."
+      ],
+      "ne": [
+        "नगरपालिकाको अपाङ्गता समन्वय समितिमा पुनः मूल्याङ्कनका लागि निवेदन दिनुहोस्।",
+        "सामाजिक सुरक्षा हेल्पलाइन ११४० मा सम्पर्क गर्नुहोस्।"
+      ]
+    },
+    "form_name": "Social Security Form 15 (Disability)",
+    "helpline": "1140",
+    "official_source": "Department of National ID and Civil Registration (DoNIDCR)",
+    "official_url": "https://donidcr.gov.np",
+    "last_verified_date": "2026-07-15",
+    "is_verified": true,
+    "active": true,
+    "incompatible_with": ["senior-citizen-allowance", "widow-pension"]
+  },
+  {
+    "id": "farmer-seed-grant",
+    "name": {
+      "en": "Smallholder Farmer Seed & Fertilizer Grant",
+      "ne": "साना किसान बीउ तथा मल अनुदान कार्यक्रम"
+    },
+    "simple_name": {
+      "en": "Yearly Cash & Seed Grant for Farmers",
+      "ne": "किसानका लागि वार्षिक बीउ, मल तथा कृषि अनुदान"
+    },
+    "category": "agriculture",
+    "government_level": "federal",
+    "province_coverage": "All Nepal (7 Provinces)",
+    "target_beneficiaries": {
+      "en": "Smallholder farmers and agricultural workers with monthly income NPR 25,000 or less",
+      "ne": "रु. २५,००० वा सोभन्दा कम मासिक आय भएका साना किसान र कृषि श्रमिकहरू"
+    },
+    "description": {
+      "en": "Annual municipal agriculture subsidy supporting smallholder farmers with improved seeds, fertilizer vouchers, and irrigation tools.",
+      "ne": "साना किसानहरूलाई उन्नत बीउ, रासायनिक मल र सिँचाइ उपकरण खरिदमा सहयोग पुर्‍याउन दिइने वार्षिक कृषि अनुदान।"
+    },
+    "benefit_amount": 10000,
+    "benefit_period": "annual",
+    "payment_frequency": {
+      "en": "Annual seasonal disbursement (Asar / Mangsir)",
+      "ne": "वार्षिक बाली सिजनअनुसार (असार / मंसिर) वितरण"
+    },
+    "duration": {
+      "en": "Annual seasonal grant (Asar / Mangsir)",
+      "ne": "वार्षिक बाली मौसम अनुसार (असार / मंसिर)"
+    },
+    "criteria": {
+      "occupations": ["farmer", "agricultural_worker"],
+      "max_monthly_income": 25000
+    },
+    "required_document_types": ["citizenship_id", "land_or_farmer_proof"],
+    "documents": {
+      "en": [
+        "Nepali Citizenship Certificate copy",
+        "Land ownership certificate (Lalpurja) or tenant farming agreement",
+        "Farmer Group / Ward Agriculture Registration slip"
+      ],
+      "ne": [
+        "नेपाली नागरिकता प्रमाणपत्रको प्रतिलिपि",
+        "जग्गाधनी पुर्जा (लालपुर्जा) वा मोही / भाडा करार पत्र",
+        "किसान समूह वा वडा कृषि दर्ता प्रमाणपत्र"
+      ]
+    },
+    "application_steps": {
+      "en": [
+        "Register as a smallholder farmer at your Municipality Agriculture Branch.",
+        "Fill out Agriculture Grant Form AG-04 with your crop plan.",
+        "Submit land or lease proof before the seasonal deadline.",
+        "Collect your subsidy voucher or bank transfer."
+      ],
+      "ne": [
+        "नगरपालिकाको कृषि शाखामा किसान सूचीकरण गराउनुहोस्।",
+        "बाली योजनासहित कृषि अनुदान फारम AG-04 भर्नुहोस्।",
+        "जग्गाधनी पुर्जा वा खेती प्रमाण संलग्न गरी बुझाउनुहोस्।",
+        "अनुदान कुपन वा बैंक खातामा रकम प्राप्त गर्नुहोस्।"
+      ]
+    },
+    "grievance_steps": {
+      "en": [
+        "Submit a review request to the Krishi Gyan Kendra in your district.",
+        "Call the Ministry of Agriculture farmer helpline 1138."
+      ],
+      "ne": [
+        "जिल्ला कृषि ज्ञान केन्द्रमा लिखित निवेदन दिनुहोस्।",
+        "कृषि मन्त्रालयको किसान हेल्पलाइन ११३८ मा फोन गर्नुहोस्।"
+      ]
+    },
+    "form_name": "Municipal Agriculture Form AG-04",
+    "helpline": "1138",
+    "official_source": "Ministry of Agriculture and Livestock Development",
+    "official_url": "https://moald.gov.np",
+    "last_verified_date": "2026-07-15",
+    "is_verified": true,
+    "active": true
+  },
+  {
+    "id": "student-scholarship",
+    "name": {
+      "en": "Low-Income Higher & Secondary Student Scholarship",
+      "ne": "विपन्न तथा जेहेन्दार विद्यार्थी छात्रवृत्ति"
+    },
+    "simple_name": {
+      "en": "Yearly School & College Fee Support",
+      "ne": "कम आय भएका विद्यार्थीका लागि वार्षिक छात्रवृत्ति"
+    },
+    "category": "education",
+    "government_level": "federal",
+    "province_coverage": "All Nepal (7 Provinces)",
+    "target_beneficiaries": {
+      "en": "Students aged 26 or younger from households earning NPR 18,000 or less monthly",
+      "ne": "रु. १८,००० वा कम मासिक आय भएका परिवारका २६ वर्षमुनिका विद्यार्थी"
+    },
+    "description": {
+      "en": "Annual tuition and textbook scholarship for students aged 26 or younger from low-income families studying in community schools or colleges.",
+      "ne": "सामुदायिक विद्यालय वा कलेजमा अध्ययनरत २६ वर्षमुनिका न्यून आय भएका विद्यार्थीका लागि वार्षिक शिक्षण र पुस्तक छात्रवृत्ति।"
+    },
+    "benefit_amount": 12000,
+    "benefit_period": "annual",
+    "payment_frequency": {
+      "en": "Annual payment per academic year",
+      "ne": "प्रति शैक्षिक वर्ष एकमुष्ट भुक्तानी"
+    },
+    "duration": {
+      "en": "Per academic year",
+      "ne": "प्रति शैक्षिक सत्र (वार्षिक)"
+    },
+    "criteria": {
+      "occupations": ["student"],
+      "max_age": 26,
+      "max_monthly_income": 18000
+    },
+    "required_document_types": ["citizenship_id", "student_enrollment_proof", "income_or_ward_letter"],
+    "documents": {
+      "en": [
+        "Student ID Card and school/college enrollment letter",
+        "Latest academic transcript / mark sheet",
+        "Ward Office family income verification letter",
+        "Citizenship or Birth Certificate copy"
+      ],
+      "ne": [
+        "विद्यार्थी परिचयपत्र र विद्यालय/कलेजको सिफारिस पत्र",
+        "पछिल्लो परीक्षाको लब्धाङ्क पत्र (मार्कसिट)",
+        "वडा कार्यालयको पारिवारिक आय प्रमाणित पत्र",
+        "नागरिकता वा जन्म दर्ताको प्रतिलिपि"
+      ]
+    },
+    "application_steps": {
+      "en": [
+        "Collect an enrollment verification letter from your school or campus.",
+        "Get a family income verification slip from your Ward Office.",
+        "Submit Scholarship Form ED-09 at your school administration or Municipality Education Unit."
+      ],
+      "ne": [
+        "विद्यालय वा कलेजबाट अध्ययनरत सिफारिस पत्र लिनुहोस्।",
+        "वडा कार्यालयबाट पारिवारिक आय प्रमाणित गराउनुहोस्।",
+        "छात्रवृत्ति फारम ED-09 विद्यालय वा नगरपालिका शिक्षा शाखामा बुझाउनुहोस्।"
+      ]
+    },
+    "grievance_steps": {
+      "en": [
+        "Contact the Municipality Education Officer for scholarship list review.",
+        "Call the Ministry of Education helpline 1142."
+      ],
+      "ne": [
+        "नगरपालिका शिक्षा शाखा प्रमुखसमक्ष पुनरावलोकन निवेदन दिनुहोस्।",
+        "शिक्षा मन्त्रालयको हेल्पलाइन ११४२ मा फोन गर्नुहोस्।"
+      ]
+    },
+    "form_name": "Education Scholarship Form ED-09",
+    "helpline": "1142",
+    "official_source": "Ministry of Education, Science and Technology",
+    "official_url": "https://moest.gov.np",
+    "last_verified_date": "2026-07-15",
+    "is_verified": true,
+    "active": true
+  },
+  {
+    "id": "safe-housing-grant",
+    "name": {
+      "en": "Janata Awas Safe Housing Assistance",
+      "ne": "जनता आवास सुरक्षित घर निर्माण सहयोग"
+    },
+    "simple_name": {
+      "en": "Grant to Repair or Build a Safe Roof & Home",
+      "ne": "सुरक्षित घर र छानो मर्मतका लागि सरकारी सहयोग"
+    },
+    "category": "housing",
+    "government_level": "federal",
+    "province_coverage": "All Nepal (7 Provinces)",
+    "target_beneficiaries": {
+      "en": "Daily-wage, construction, domestic, and factory workers earning NPR 15,000 or less monthly",
+      "ne": "रु. १५,००० वा कम मासिक आय भएका दैनिक ज्यालादारी, निर्माण, घरेलु तथा कारखाना श्रमिक"
+    },
+    "description": {
+      "en": "Targeted housing and roof safety grant for daily-wage laborers and low-income workers upgrading unsafe dwellings.",
+      "ne": "दैनिक ज्यालादारी मजदुर र न्यून आय भएका श्रमिक परिवारको असुरक्षित घर र छानो मर्मतका लागि दिइने आवास सहयोग।"
+    },
+    "benefit_amount": 15000,
+    "benefit_period": "annual",
+    "payment_frequency": {
+      "en": "Annual installment upon Ward inspection",
+      "ne": "वडा प्राविधिक निरीक्षणपछि वार्षिक किस्तामा भुक्तानी"
+    },
+    "duration": {
+      "en": "Annual housing improvement installment",
+      "ne": "वार्षिक आवास सुधार किस्ता"
+    },
+    "criteria": {
+      "occupations": ["laborer", "construction_worker", "factory_worker", "domestic_worker"],
+      "max_monthly_income": 15000
+    },
+    "required_document_types": ["citizenship_id", "housing_vulnerability_proof", "bank_passbook"],
+    "documents": {
+      "en": [
+        "Nepali Citizenship Certificate copy",
+        "Ward Housing Vulnerability Verification",
+        "Photo of current dwelling structure",
+        "Bank account passbook copy"
+      ],
+      "ne": [
+        "नेपाली नागरिकता प्रमाणपत्रको प्रतिलिपि",
+        "वडा कार्यालयको असुरक्षित आवास प्रमाणित पत्र",
+        "हालको घरको फोटो",
+        "बैंक खाता पासबुकको प्रतिलिपि"
+      ]
+    },
+    "application_steps": {
+      "en": [
+        "Ask your Ward Engineer or Ward Chair to inspect and certify your home condition.",
+        "Attach dwelling photos and citizenship to Housing Form HS-02.",
+        "Submit at the Urban Development & Housing Desk in your Municipality."
+      ],
+      "ne": [
+        "वडा प्राविधिक वा वडा अध्यक्षबाट घरको अवस्था प्रमाणित गराउनुहोस्।",
+        "घरको फोटो र नागरिकतासहित आवास फारम HS-02 मा संलग्न गर्नुहोस्।",
+        "नगरपालिकाको सहरी विकास तथा आवास शाखामा बुझाउनुहोस्।"
+      ]
+    },
+    "grievance_steps": {
+      "en": [
+        "Appeal to the District Urban Development and Building Construction Office.",
+        "Contact your Municipality Infrastructure Committee."
+      ],
+      "ne": [
+        "जिल्ला सहरी विकास तथा भवन निर्माण कार्यालयमा निवेदन दिनुहोस्।",
+        "नगरपालिका पूर्वाधार समितिमा सम्पर्क गर्नुहोस्।"
+      ]
+    },
+    "form_name": "Janata Awas Form HS-02",
+    "helpline": "16600150050",
+    "official_source": "Ministry of Urban Development",
+    "official_url": "https://moud.gov.np",
+    "last_verified_date": "2026-07-15",
+    "is_verified": true,
+    "active": true
+  },
+  {
+    "id": "bagmati-elder-medical-topup",
+    "name": {
+      "en": "Bagmati Municipal Senior Medicine & Care Top-Up",
+      "ne": "बागमती स्थानीय ज्येष्ठ नागरिक औषधि तथा हेरचाह सहायता"
+    },
+    "simple_name": {
+      "en": "Provincial & Municipal Medicine Support for Seniors in Bagmati",
+      "ne": "बागमती प्रदेशका ज्येष्ठ नागरिकका लागि औषधि र स्वास्थ्य सहायता"
+    },
+    "category": "health",
+    "government_level": "provincial",
+    "province_coverage": "Bagmati Province",
+    "target_beneficiaries": {
+      "en": "Senior citizens aged 65+ permanently residing in Bagmati Province municipalities",
+      "ne": "बागमती प्रदेशका स्थानीय तहमा बसोबास गर्ने ६५ वर्षमाथिका ज्येष्ठ नागरिक"
+    },
+    "description": {
+      "en": "Supplemental provincial/municipal medical checkup and essential medicine grant for Bagmati Province elders (subject to annual municipal budget confirmation).",
+      "ne": "बागमती प्रदेशका स्थानीय तहमा बसोबास गर्ने ज्येष्ठ नागरिकका लागि औषधि र नियमित स्वास्थ्य परीक्षण सहयोग (स्थानीय तहको वार्षिक बजेट र वडा प्रमाणीकरणमा आधारित)।"
+    },
+    "benefit_amount": 3000,
+    "benefit_period": "annual",
+    "payment_frequency": {
+      "en": "Annual reimbursement or Ward clinic voucher",
+      "ne": "वार्षिक स्वास्थ्य कुपन वा खर्च सोधभर्ना"
+    },
+    "duration": {
+      "en": "Annual (subject to local ward confirmation)",
+      "ne": "वार्षिक (वडा कार्यालय प्रमाणीकरण अधीनमा)"
+    },
+    "criteria": {
+      "min_age": 65,
+      "provinces": ["Bagmati"],
+      "districts": ["Chitwan", "Kathmandu", "Lalitpur", "Bhaktapur", "Makwanpur"],
+      "requires_local_verification": true
+    },
+    "required_document_types": ["citizenship_id", "dob_proof", "income_or_ward_letter"],
+    "documents": {
+      "en": [
+        "Nepali Citizenship showing permanent address in Bagmati Province",
+        "Ward Residency & Senior Health Desk Enrollment Slip"
+      ],
+      "ne": [
+        "बागमती प्रदेशको स्थायी ठेगाना खुलेको नेपाली नागरिकता",
+        "वडा बसोबास तथा ज्येष्ठ नागरिक स्वास्थ्य दर्ता सिफारिस"
+      ]
+    },
+    "application_steps": {
+      "en": [
+        "Confirm active municipal budget availability at your Ward Health Desk.",
+        "Register with your Citizenship Certificate at the Municipality Health Unit."
+      ],
+      "ne": [
+        "आफ्नो वडा स्वास्थ्य डेस्कमा स्थानीय कार्यक्रम चालु भए/नभएको यकिन गर्नुहोस्।",
+        "नागरिकता प्रमाणपत्रसहित नगरपालिका स्वास्थ्य शाखामा नाम दर्ता गराउनुहोस्।"
+      ]
+    },
+    "grievance_steps": {
+      "en": [
+        "Contact your Municipality Health Coordinator or Bagmati Social Development Desk."
+      ],
+      "ne": [
+        "नगरपालिका स्वास्थ्य संयोजक वा बागमती प्रदेश सामाजिक विकास इकाइमा सम्पर्क गर्नुहोस्।"
+      ]
+    },
+    "form_name": "Municipal Health Support Form BM-05",
+    "helpline": "1140",
+    "official_source": "Bagmati Province Social Development Portal / Municipal Desk",
+    "official_url": "https://mosd.bagamati.gov.np",
+    "last_verified_date": "2026-06-01",
+    "is_verified": false,
+    "active": true
+  },
+  {
+    "id": "karnali-child-nutrition-grant",
+    "name": {
+      "en": "Child Nutrition Grant (Under-5 Support)",
+      "ne": "बाल पोषण भत्ता (५ वर्षमुनिका बालबालिकाका लागि)"
+    },
+    "simple_name": {
+      "en": "Monthly Nutrition Money for Children Under 5",
+      "ne": "५ वर्षमुनिका बालबालिकाको मासिक पोषण भत्ता"
+    },
+    "category": "health",
+    "government_level": "federal",
+    "province_coverage": "Targeted Provinces (Karnali, Madhesh & listed municipalities)",
+    "target_beneficiaries": {
+      "en": "Children aged under 5 with birth registration in designated districts/provinces",
+      "ne": "तोकिएका जिल्ला र प्रदेशका ५ वर्षमुनिका जन्म दर्ता भएका बालबालिका"
+    },
+    "description": {
+      "en": "Monthly child nutrition cash grant under Nepal's Social Security framework to improve nutrition for children under age 5.",
+      "ne": "५ वर्षमुनिका बालबालिकाको पोषण सुधारका लागि नेपाल सरकारको सामाजिक सुरक्षा कार्यक्रमअन्तर्गत दिइने मासिक बाल पोषण भत्ता।"
+    },
+    "benefit_amount": 532,
+    "benefit_period": "monthly",
+    "payment_frequency": {
+      "en": "Paid quarterly to parent/guardian bank account",
+      "ne": "अभिभावकको बैंक खातामा प्रत्येक चौमासिकमा भुक्तानी"
+    },
+    "duration": {
+      "en": "Until child reaches age 5",
+      "ne": "बालबालिका ५ वर्ष नपुगेसम्म"
+    },
+    "criteria": {
+      "max_age": 4,
+      "requires_local_verification": true
+    },
+    "required_document_types": ["dob_proof", "citizenship_id", "bank_passbook"],
+    "documents": {
+      "en": [
+        "Child's Birth Registration Certificate from Ward Office",
+        "Parent/Guardian Nepali Citizenship Certificate",
+        "Guardian Bank Account Details"
+      ],
+      "ne": [
+        "वडा कार्यालयबाट जारी बालबालिकाको जन्म दर्ता प्रमाणपत्र",
+        "आमा/बाबु वा संरक्षकको नेपाली नागरिकता",
+        "संरक्षकको बैंक खाता विवरण"
+      ]
+    },
+    "application_steps": {
+      "en": [
+        "Register the child's birth at your Ward Office within 35 days.",
+        "Submit Child Nutrition Form at the Ward Social Security desk with guardian ID."
+      ],
+      "ne": [
+        "वडा कार्यालयमा बालबालिकाको जन्म दर्ता गराउनुहोस्।",
+        "अभिभावकको नागरिकतासहित वडा सामाजिक सुरक्षा डेस्कमा बाल पोषण फारम बुझाउनुहोस्।"
+      ]
+    },
+    "grievance_steps": {
+      "en": [
+        "Request review from the Ward Secretary or call DoNIDCR helpline 1140."
+      ],
+      "ne": [
+        "वडा सचिव वा राष्ट्रिय परिचयपत्र तथा पञ्जीकरण विभागको हेल्पलाइन ११४० मा सम्पर्क गर्नुहोस्।"
+      ]
+    },
+    "form_name": "Social Security Child Nutrition Form",
+    "helpline": "1140",
+    "official_source": "Department of National ID and Civil Registration (DoNIDCR)",
+    "official_url": "https://donidcr.gov.np",
+    "last_verified_date": "2026-07-15",
+    "is_verified": true,
+    "active": true
+  },
+  {
+    "id": "local-orphan-vulnerable-support",
+    "name": {
+      "en": "Municipal Orphan & Vulnerable Child Protection Grant",
+      "ne": "स्थानीय अनाथ तथा जोखिमपूर्ण बालबालिका संरक्षण सहायता"
+    },
+    "simple_name": {
+      "en": "Local Education & Care Support for Orphan/Vulnerable Children",
+      "ne": "अनाथ तथा जोखिममा रहेका बालबालिकाका लागि स्थानीय सहयोग"
+    },
+    "category": "education",
+    "government_level": "local",
+    "province_coverage": "Municipal Ward Programs (Subject to Local Verification)",
+    "target_beneficiaries": {
+      "en": "Orphan or vulnerable children under age 18 certified by Ward Child Protection Committee",
+      "ne": "वडा बाल संरक्षण समितिबाट प्रमाणित १८ वर्षमुनिका अनाथ वा जोखिमपूर्ण बालबालिका"
+    },
+    "description": {
+      "en": "Local municipal child welfare allowance supporting schooling and guardianship care for orphan or vulnerable minors (requires Ward verification).",
+      "ne": "अनाथ तथा जोखिममा रहेका बालबालिकाको शिक्षा र हेरचाहका लागि स्थानीय तहबाट प्रदान गरिने सहायता (वडा प्रमाणीकरण आवश्यक)।"
+    },
+    "benefit_amount": 1000,
+    "benefit_period": "monthly",
+    "payment_frequency": {
+      "en": "Quarterly payment via Municipal Child Welfare Fund (unverified local schedule)",
+      "ne": "नगरपालिका बाल कल्याण कोषमार्फत भुक्तानी (स्थानीय तह अनुसार फरक पर्न सक्छ)"
+    },
+    "duration": {
+      "en": "Until age 18 (verified annually)",
+      "ne": "१८ वर्ष नपुगेसम्म (वार्षिक प्रमाणीकरण)"
+    },
+    "criteria": {
+      "max_age": 17,
+      "requires_orphan_or_vulnerable_child": true,
+      "requires_local_verification": true
+    },
+    "required_document_types": ["dob_proof", "income_or_ward_letter", "citizenship_id"],
+    "documents": {
+      "en": [
+        "Child Birth Registration Certificate",
+        "Ward Child Protection Committee Verification Letter",
+        "Guardian Citizenship Certificate"
+      ],
+      "ne": [
+        "बालबालिकाको जन्म दर्ता प्रमाणपत्र",
+        "वडा बाल संरक्षण समितिको सिफारिस पत्र",
+        "संरक्षकको नागरिकता प्रमाणपत्र"
+      ]
+    },
+    "application_steps": {
+      "en": [
+        "Contact your Ward Child Protection Committee or Municipality Women & Children Section.",
+        "Submit guardian documents and birth registration for social assessment."
+      ],
+      "ne": [
+        "वडा बाल संरक्षण समिति वा नगरपालिका महिला तथा बालबालिका शाखामा सम्पर्क गर्नुहोस्।",
+        "जन्म दर्ता र संरक्षकको कागजातसहित निवेदन पेस गर्नुहोस्।"
+      ]
+    },
+    "grievance_steps": {
+      "en": [
+        "Call National Child Rights Council helpline 1098 (Bal Helpline Nepal)."
+      ],
+      "ne": [
+        "बाल हेल्पलाइन नम्बर १०९८ मा निःशुल्क फोन गर्नुहोस्।"
+      ]
+    },
+    "form_name": "Municipal Child Protection Form CP-02",
+    "helpline": "1098",
+    "official_source": "Local Municipal Women, Children & Social Welfare Section (Unverified Local Grant)",
+    "official_url": "https://ncrc.gov.np",
+    "last_verified_date": "2026-05-10",
+    "is_verified": false,
+    "active": true
+  },
+  {
+    "id": "endangered-indigenous-allowance",
+    "name": {
+      "en": "Endangered Indigenous Community Social Security Allowance",
+      "ne": "लोपोन्मुख आदिवासी जनजाति सामाजिक सुरक्षा भत्ता"
+    },
+    "simple_name": {
+      "en": "Monthly Allowance for Listed Endangered Communities",
+      "ne": "सूचीकृत लोपोन्मुख आदिवासी जनजातिका लागि मासिक भत्ता"
+    },
+    "category": "pension",
+    "government_level": "federal",
+    "province_coverage": "All Nepal (7 Provinces)",
+    "target_beneficiaries": {
+      "en": "Citizens belonging to the 10 officially listed endangered indigenous nationalities (Kusunda, Bankariya, Raute, Surel, Hayu, Raji, Kisan, Lepcha, Meche, Kuswadiya)",
+      "ne": "नेपाल सरकारद्वारा सूचीकृत १० लोपोन्मुख आदिवासी जनजाति समुदायका नागरिकहरू"
+    },
+    "description": {
+      "en": "Monthly social security allowance provided to every registered member of officially designated endangered indigenous communities in Nepal.",
+      "ne": "नेपाल सरकारको सामाजिक सुरक्षा ऐनअन्तर्गत सूचीकृत १० लोपोन्मुख आदिवासी जनजाति समुदायका प्रत्येक सदस्यलाई दिइने मासिक भत्ता।"
+    },
+    "benefit_amount": 3990,
+    "benefit_period": "monthly",
+    "payment_frequency": {
+      "en": "Paid quarterly into bank account (calculated monthly)",
+      "ne": "मासिक दरमा गणना भई प्रत्येक चौमासिकमा बैंक खातामा भुक्तानी"
+    },
+    "duration": {
+      "en": "Lifetime (annual renewal in Shrawan)",
+      "ne": "आजीवन (हरेक वर्ष साउनमा नवीकरण)"
+    },
+    "processing_info": {
+      "en": "Ward Social Security verification takes 15–30 working days after submitting community verification.",
+      "ne": "समुदाय सिफारिस र कागजात बुझाएपछि वडा कार्यालयबाट १५–३० कार्यदिनमा दर्ता पूरा हुन्छ।"
+    },
+    "effective_date": "2025-07-17",
+    "criteria": {
+      "requires_endangered_community": true,
+      "requires_local_verification": true
+    },
+    "required_document_types": ["citizenship_id", "income_or_ward_letter", "bank_passbook"],
+    "documents": {
+      "en": [
+        "Nepali Citizenship Certificate or Child Birth Registration",
+        "Ward Office / National Foundation for Development of Indigenous Nationalities community verification",
+        "Bank account details of beneficiary or guardian"
+      ],
+      "ne": [
+        "नेपाली नागरिकता प्रमाणपत्र वा जन्म दर्ता",
+        "वडा कार्यालय वा आदिवासी जनजाति उत्थान राष्ट्रिय प्रतिष्ठानको समुदाय सिफारिस",
+        "लाभग्राही वा अभिभावकको बैंक खाता विवरण"
+      ]
+    },
+    "application_steps": {
+      "en": [
+        "Collect community verification letter from your Ward Office or Indigenous Nationalities desk.",
+        "Submit Social Security Registration Form along with citizenship and bank details at your Ward Office."
+      ],
+      "ne": [
+        "वडा कार्यालयबाट लोपोन्मुख समुदाय प्रमाणित सिफारिस लिनुहोस्।",
+        "नागरिकता र बैंक खाता विवरणसहित वडा सामाजिक सुरक्षा डेस्कमा दर्ता फारम बुझाउनुहोस्।"
+      ]
+    },
+    "grievance_steps": {
+      "en": [
+        "Contact the Rural/Municipal Executive Social Security Committee or call helpline 1140."
+      ],
+      "ne": [
+        "स्थानीय तहको सामाजिक सुरक्षा समिति वा हेल्पलाइन ११४० मा सम्पर्क गर्नुहोस्।"
+      ]
+    },
+    "form_name": "Social Security Form 16 (Endangered Community)",
+    "helpline": "1140",
+    "official_source": "Department of National ID and Civil Registration (DoNIDCR)",
+    "official_url": "https://donidcr.gov.np",
+    "last_verified_date": "2026-07-15",
+    "is_verified": true,
+    "active": true,
+    "incompatible_with": ["senior-citizen-allowance", "widow-pension", "disability-allowance"]
+  },
+  {
+    "id": "safe-motherhood-aama-program",
+    "name": {
+      "en": "Safe Motherhood (Aama) Delivery & Nutrition Support",
+      "ne": "आमा सुरक्षा तथा सुत्केरी पोषण कार्यक्रम"
+    },
+    "simple_name": {
+      "en": "Transport & Antenatal Cash Support for Mothers",
+      "ne": "गर्भवती जाँच र संस्थागत सुत्केरीका लागि यातायात तथा पोषण सहयोग"
+    },
+    "category": "maternity",
+    "government_level": "federal",
+    "province_coverage": "All Nepal (Mountain, Hill & Terai health facilities)",
+    "target_beneficiaries": {
+      "en": "Pregnant women completing 4 antenatal checkups and delivering at listed public/community birthing centers",
+      "ne": "स्वास्थ्य संस्थामा ४ पटक गर्भ जाँच र सुरक्षित प्रसूति गराउने आमाहरू"
+    },
+    "description": {
+      "en": "Free delivery services plus transport and ANC incentive cash grant (varies across Terai, Hill, and Mountain districts) under the Aama Suraksha Program.",
+      "ne": "आमा सुरक्षा कार्यक्रमअन्तर्गत निःशुल्क प्रसूति सेवा, ४ पटक गर्भ जाँच प्रोत्साहन र भूगोलअनुसार यातायात खर्च सहयोग।"
+    },
+    "benefit_amount": 2000,
+    "benefit_period": "one_time",
+    "payment_frequency": {
+      "en": "Disbursed at discharge from listed birthing health facility",
+      "ne": "स्वास्थ्य संस्थाबाट सुत्केरी भई डिस्चार्ज हुने समयमा प्रदान"
+    },
+    "duration": {
+      "en": "Per institutional delivery (plus 4 ANC visits incentive)",
+      "ne": "प्रत्येक संस्थागत सुत्केरीमा एकमुष्ट"
+    },
+    "processing_info": {
+      "en": "Provided directly at registered public hospitals, PHCCs, or health posts with ANC card.",
+      "ne": "सरकारी अस्पताल वा प्रसूति केन्द्रमा गर्भ जाँच कार्ड देखाएपछि सोही दिन प्रक्रिया पूरा हुन्छ।"
+    },
+    "effective_date": "2025-07-17",
+    "criteria": {
+      "gender": ["female"],
+      "min_age": 15,
+      "max_age": 49,
+      "requires_maternity_or_postnatal": true,
+      "requires_local_verification": true
+    },
+    "required_document_types": ["citizenship_id", "income_or_ward_letter"],
+    "documents": {
+      "en": [
+        "Antenatal Care (ANC) Maternal Card showing 4 scheduled visits",
+        "Mother's Citizenship Certificate or Identity Document",
+        "Institutional Delivery Discharge Slip"
+      ],
+      "ne": [
+        "४ पटक गर्भ जाँच गरेको मातृ स्वास्थ्य (ANC) कार्ड",
+        "आमाको नागरिकता वा परिचयपत्र",
+        "स्वास्थ्य संस्थाको सुत्केरी डिस्चार्ज कागज"
+      ]
+    },
+    "application_steps": {
+      "en": [
+        "Complete 4 regular ANC checkups at your local health post or hospital.",
+        "Deliver at a listed birthing center and present your ANC card at the Aama Program counter."
+      ],
+      "ne": [
+        "नजिकको स्वास्थ्य चौकी वा अस्पतालमा नियमित ४ पटक गर्भ जाँच गराउनुहोस्।",
+        "तोकिएको प्रसूति केन्द्रमा सुत्केरी भई आमा सुरक्षा काउन्टरमा कार्ड बुझाउनुहोस्।"
+      ]
+    },
+    "grievance_steps": {
+      "en": [
+        "Report missing disbursement to the Hospital Social Service Unit or District Health Office.",
+        "Call Ministry of Health helpline 1115."
+      ],
+      "ne": [
+        "अस्पतालको सामाजिक सेवा इकाइ वा जिल्ला स्वास्थ्य कार्यालयमा जानकारी गराउनुहोस्।",
+        "स्वास्थ्य मन्त्रालयको हेल्पलाइन १११५ मा फोन गर्नुहोस्।"
+      ]
+    },
+    "form_name": "Aama Suraksha Facility Claim Slip",
+    "helpline": "1115",
+    "official_source": "Ministry of Health and Population (MoHP)",
+    "official_url": "https://mohp.gov.np",
+    "last_verified_date": "2026-07-15",
+    "is_verified": true,
+    "active": true
+  },
+  {
+    "id": "disaster-emergency-relief",
+    "name": {
+      "en": "Disaster & Monsoon Emergency Household Relief",
+      "ne": "विपद् तथा आकस्मिक राहत सहायता"
+    },
+    "simple_name": {
+      "en": "Immediate Relief for Disaster-Affected Families",
+      "ne": "बाढी, पहिरो वा आगलागी पीडित परिवारका लागि आकस्मिक राहत"
+    },
+    "category": "emergency",
+    "government_level": "local",
+    "province_coverage": "All Nepal (District Disaster Management Committee)",
+    "target_beneficiaries": {
+      "en": "Households displaced or severely affected by floods, landslides, fire, or earthquakes",
+      "ne": "बाढी, पहिरो, भूकम्प वा आगलागीबाट विस्थापित तथा प्रभावित परिवार"
+    },
+    "description": {
+      "en": "Immediate emergency cash and temporary shelter relief coordinated by the Ward Disaster Committee and District Administration Office (amounts depend on official damage assessment).",
+      "ne": "विपद्बाट घर वा जीविकोपार्जनमा क्षति पुगेका परिवारका लागि वडा तथा जिल्ला विपद् व्यवस्थापन समितिबाट प्रदान गरिने आकस्मिक राहत।"
+    },
+    "benefit_amount": 15000,
+    "benefit_period": "one_time",
+    "payment_frequency": {
+      "en": "One-time emergency disbursement after Police & Ward damage assessment (varies by severity)",
+      "ne": "प्रहरी मुचुल्का र वडा मूल्याङ्कनपछि एकमुष्ट (क्षतिको आधारमा फरक पर्न सक्छ)"
+    },
+    "duration": {
+      "en": "Emergency relief event-based",
+      "ne": "विपद् घटनाअनुसार एकपटक"
+    },
+    "processing_info": {
+      "en": "Fast-track verification through Ward Office, Nepal Police Muchulka, and District Administration Office.",
+      "ne": "प्रहरी मुचुल्का र वडा सिफारिसपछि जिल्ला विपद् व्यवस्थापन समितिबाट द्रुत प्रक्रियामा वितरण।"
+    },
+    "effective_date": "2025-07-17",
+    "criteria": {
+      "requires_disaster_impact": true,
+      "requires_local_verification": true
+    },
+    "required_document_types": ["citizenship_id", "housing_vulnerability_proof", "income_or_ward_letter"],
+    "documents": {
+      "en": [
+        "Ward Disaster Assessment & Recommendation Letter",
+        "Nepal Police Incident Report (Muchulka)",
+        "Citizenship Certificate of Household Head"
+      ],
+      "ne": [
+        "वडा कार्यालयको विपद् क्षति सिफारिस पत्र",
+        "नेपाल प्रहरीको घटनास्थल मुचुल्का",
+        "घरमुलीको नेपाली नागरिकता प्रमाणपत्र"
+      ]
+    },
+    "application_steps": {
+      "en": [
+        "Report the incident immediately to your Ward Office and nearest Police Station for inspection.",
+        "Submit the Ward recommendation and Muchulka to the Municipality Disaster Desk or DAO."
+      ],
+      "ne": [
+        "विपद् लगत्तै नजिकको प्रहरी चौकी र वडा कार्यालयमा क्षतिको जानकारी गराउनुहोस्।",
+        "प्रहरी मुचुल्का र वडा सिफारिससहित नगरपालिका वा जिल्ला प्रशासन कार्यालयमा पेस गर्नुहोस्।"
+      ]
+    },
+    "grievance_steps": {
+      "en": [
+        "Call National Emergency Operation Center (NEOC) helpline 1149 or contact your Chief District Officer."
+      ],
+      "ne": [
+        "राष्ट्रिय आपतकालीन कार्यसञ्चालन केन्द्रको टोल-फ्री नम्बर ११४९ मा फोन गर्नुहोस्।"
+      ]
+    },
+    "form_name": "DDMC Emergency Relief Form DR-01",
+    "helpline": "1149",
+    "official_source": "National Disaster Risk Reduction and Management Authority (Unverified Local Amount)",
+    "official_url": "https://bipad.gov.np",
+    "last_verified_date": "2026-06-01",
+    "is_verified": false,
+    "active": true
+  }
+]

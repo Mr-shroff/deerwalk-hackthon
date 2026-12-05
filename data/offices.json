@@ -1,0 +1,272 @@
+[
+  {
+    "district": "Chitwan",
+    "districtNe": "चितवन",
+    "officeName": {
+      "en": "Bharatpur Metropolitan City — Social Security & Ward Service Desk",
+      "ne": "भरतपुर महानगरपालिका — सामाजिक सुरक्षा तथा वडा सेवा डेस्क"
+    },
+    "address": {
+      "en": "Bypass Road, Bharatpur-10, Chitwan",
+      "ne": "बाइपास रोड, भरतपुर-१०, चितवन"
+    },
+    "hours": {
+      "en": "Sun–Thu: 10:00 AM – 5:00 PM · Fri: 10:00 AM – 3:00 PM",
+      "ne": "आइत–बिही: बिहान १०:०० – बेलुका ५:०० · शुक्र: १०:०० – ३:००"
+    },
+    "phone": "056-520720",
+    "mapUrl": "https://maps.google.com/?q=Bharatpur+Metropolitan+City+Office+Chitwan+Nepal"
+  },
+  {
+    "district": "Kathmandu",
+    "districtNe": "काठमाडौँ",
+    "officeName": {
+      "en": "Kathmandu Metropolitan City — Social Development & Welfare Division",
+      "ne": "काठमाडौँ महानगरपालिका — सामाजिक विकास तथा कल्याण विभाग"
+    },
+    "address": {
+      "en": "Kamaladi, Kathmandu 44600",
+      "ne": "कमलादी, काठमाडौँ ४४६००"
+    },
+    "hours": {
+      "en": "Sun–Thu: 10:00 AM – 5:00 PM · Fri: 10:00 AM – 3:00 PM",
+      "ne": "आइत–बिही: बिहान १०:०० – बेलुका ५:०० · शुक्र: १०:०० – ३:००"
+    },
+    "phone": "01-5909030",
+    "mapUrl": "https://maps.google.com/?q=Kathmandu+Metropolitan+City+Kamaladi+Nepal"
+  },
+  {
+    "district": "Lalitpur",
+    "districtNe": "ललितपुर",
+    "officeName": {
+      "en": "Lalitpur Metropolitan City — Social Security Desk",
+      "ne": "ललितपुर महानगरपालिका — सामाजिक सुरक्षा शाखा"
+    },
+    "address": {
+      "en": "Pulchowk, Lalitpur 44700",
+      "ne": "पुल्चोक, ललितपुर ४४७००"
+    },
+    "hours": {
+      "en": "Sun–Thu: 10:00 AM – 5:00 PM · Fri: 10:00 AM – 3:00 PM",
+      "ne": "आइत–बिही: बिहान १०:०० – बेलुका ५:०० · शुक्र: १०:०० – ३:००"
+    },
+    "phone": "01-5521300",
+    "mapUrl": "https://maps.google.com/?q=Lalitpur+Metropolitan+City+Pulchowk+Nepal"
+  },
+  {
+    "district": "Bhaktapur",
+    "districtNe": "भक्तपुर",
+    "officeName": {
+      "en": "Bhaktapur Municipality — Citizen Welfare Desk",
+      "ne": "भक्तपुर नगरपालिका — नागरिक कल्याण डेस्क"
+    },
+    "address": {
+      "en": "Byasi, Bhaktapur-2",
+      "ne": "ब्यासी, भक्तपुर-२"
+    },
+    "hours": {
+      "en": "Sun–Thu: 10:00 AM – 5:00 PM · Fri: 10:00 AM – 3:00 PM",
+      "ne": "आइत–बिही: बिहान १०:०० – बेलुका ५:०० · शुक्र: १०:०० – ३:००"
+    },
+    "phone": "01-6610429",
+    "mapUrl": "https://maps.google.com/?q=Bhaktapur+Municipality+Office+Nepal"
+  },
+  {
+    "district": "Kaski",
+    "districtNe": "कास्की (पोखरा)",
+    "officeName": {
+      "en": "Pokhara Metropolitan City — Social Security Branch",
+      "ne": "पोखरा महानगरपालिका — सामाजिक सुरक्षा शाखा"
+    },
+    "address": {
+      "en": "New Road, Pokhara-8, Kaski",
+      "ne": "नयाँ रोड, पोखरा-८, कास्की"
+    },
+    "hours": {
+      "en": "Sun–Thu: 10:00 AM – 5:00 PM · Fri: 10:00 AM – 3:00 PM",
+      "ne": "आइत–बिही: बिहान १०:०० – बेलुका ५:०० · शुक्र: १०:०० – ३:००"
+    },
+    "phone": "061-521105",
+    "mapUrl": "https://maps.google.com/?q=Pokhara+Metropolitan+City+Office+Nepal"
+  },
+  {
+    "district": "Morang",
+    "districtNe": "मोरङ (विराटनगर)",
+    "officeName": {
+      "en": "Biratnagar Metropolitan City — Social Welfare Counter",
+      "ne": "विराटनगर महानगरपालिका — सामाजिक कल्याण काउन्टर"
+    },
+    "address": {
+      "en": "Main Road, Biratnagar-1, Morang",
+      "ne": "मेन रोड, विराटनगर-१, मोरङ"
+    },
+    "hours": {
+      "en": "Sun–Thu: 10:00 AM – 5:00 PM · Fri: 10:00 AM – 3:00 PM",
+      "ne": "आइत–बिही: बिहान १०:०० – बेलुका ५:०० · शुक्र: १०:०० – ३:००"
+    },
+    "phone": "021-525690",
+    "mapUrl": "https://maps.google.com/?q=Biratnagar+Metropolitan+City+Office+Nepal"
+  },
+  {
+    "district": "Rupandehi",
+    "districtNe": "रुपन्देही (बुटवल)",
+    "officeName": {
+      "en": "Butwal Sub-Metropolitan City — Social Security Desk",
+      "ne": "बुटवल उपमहानगरपालिका — सामाजिक सुरक्षा डेस्क"
+    },
+    "address": {
+      "en": "Siddhartha Rajmarg, Butwal-6, Rupandehi",
+      "ne": "सिद्धार्थ राजमार्ग, बुटवल-६, रुपन्देही"
+    },
+    "hours": {
+      "en": "Sun–Thu: 10:00 AM – 5:00 PM · Fri: 10:00 AM – 3:00 PM",
+      "ne": "आइत–बिही: बिहान १०:०० – बेलुका ५:०० · शुक्र: १०:०० – ३:००"
+    },
+    "phone": "071-540120",
+    "mapUrl": "https://maps.google.com/?q=Butwal+Sub-Metropolitan+City+Nepal"
+  },
+  {
+    "district": "Jhapa",
+    "districtNe": "झापा",
+    "officeName": {
+      "en": "Birtamod Municipality — Social Welfare Desk",
+      "ne": "बिर्तामोड नगरपालिका — सामाजिक कल्याण डेस्क"
+    },
+    "address": {
+      "en": "Mahendra Highway, Birtamod-4, Jhapa",
+      "ne": "महेन्द्र राजमार्ग, बिर्तामोड-४, झापा"
+    },
+    "hours": {
+      "en": "Sun–Thu: 10:00 AM – 5:00 PM · Fri: 10:00 AM – 3:00 PM",
+      "ne": "आइत–बिही: बिहान १०:०० – बेलुका ५:०० · शुक्र: १०:०० – ३:००"
+    },
+    "phone": "023-540212",
+    "mapUrl": "https://maps.google.com/?q=Birtamod+Municipality+Jhapa+Nepal"
+  },
+  {
+    "district": "Sunsari",
+    "districtNe": "सुनसरी",
+    "officeName": {
+      "en": "Dharan Sub-Metropolitan City — Social Security Unit",
+      "ne": "धरान उपमहानगरपालिका — सामाजिक सुरक्षा इकाइ"
+    },
+    "address": {
+      "en": "Bhanu Chowk, Dharan-2, Sunsari",
+      "ne": "भानु चोक, धरान-२, सुनसरी"
+    },
+    "hours": {
+      "en": "Sun–Thu: 10:00 AM – 5:00 PM · Fri: 10:00 AM – 3:00 PM",
+      "ne": "आइत–बिही: बिहान १०:०० – बेलुका ५:०० · शुक्र: १०:०० – ३:००"
+    },
+    "phone": "025-520109",
+    "mapUrl": "https://maps.google.com/?q=Dharan+Sub-Metropolitan+City+Nepal"
+  },
+  {
+    "district": "Banke",
+    "districtNe": "बाँके (नेपालगञ्ज)",
+    "officeName": {
+      "en": "Nepalgunj Sub-Metropolitan City — Citizen Support Desk",
+      "ne": "नेपालगञ्ज उपमहानगरपालिका — नागरिक सहायता डेस्क"
+    },
+    "address": {
+      "en": "BP Chowk, Nepalgunj-10, Banke",
+      "ne": "बीपी चोक, नेपालगञ्ज-१०, बाँके"
+    },
+    "hours": {
+      "en": "Sun–Thu: 10:00 AM – 5:00 PM · Fri: 10:00 AM – 3:00 PM",
+      "ne": "आइत–बिही: बिहान १०:०० – बेलुका ५:०० · शुक्र: १०:०० – ३:००"
+    },
+    "phone": "081-520115",
+    "mapUrl": "https://maps.google.com/?q=Nepalgunj+Sub-Metropolitan+City+Nepal"
+  },
+  {
+    "district": "Kailali",
+    "districtNe": "कैलाली (धनगढी)",
+    "officeName": {
+      "en": "Dhangadhi Sub-Metropolitan City — Social Welfare Desk",
+      "ne": "धनगढी उपमहानगरपालिका — सामाजिक कल्याण डेस्क"
+    },
+    "address": {
+      "en": "Park Mod, Dhangadhi-1, Kailali",
+      "ne": "पार्क मोड, धनगढी-१, कैलाली"
+    },
+    "hours": {
+      "en": "Sun–Thu: 10:00 AM – 5:00 PM · Fri: 10:00 AM – 3:00 PM",
+      "ne": "आइत–बिही: बिहान १०:०० – बेलुका ५:०० · शुक्र: १०:०० – ३:००"
+    },
+    "phone": "091-521240",
+    "mapUrl": "https://maps.google.com/?q=Dhangadhi+Sub-Metropolitan+City+Nepal"
+  },
+  {
+    "district": "Dang",
+    "districtNe": "दाङ",
+    "officeName": {
+      "en": "Ghorahi Sub-Metropolitan City — Social Security Desk",
+      "ne": "घोराही उपमहानगरपालिका — सामाजिक सुरक्षा डेस्क"
+    },
+    "address": {
+      "en": "Tulsipur Chowk, Ghorahi-15, Dang",
+      "ne": "तुलसीपुर चोक, घोराही-१५, दाङ"
+    },
+    "hours": {
+      "en": "Sun–Thu: 10:00 AM – 5:00 PM · Fri: 10:00 AM – 3:00 PM",
+      "ne": "आइत–बिही: बिहान १०:०० – बेलुका ५:०० · शुक्र: १०:०० – ३:००"
+    },
+    "phone": "082-560132",
+    "mapUrl": "https://maps.google.com/?q=Ghorahi+Sub-Metropolitan+City+Dang+Nepal"
+  },
+  {
+    "district": "Makwanpur",
+    "districtNe": "मकवानपुर (हेटौँडा)",
+    "officeName": {
+      "en": "Hetauda Sub-Metropolitan City — Social Security Desk",
+      "ne": "हेटौँडा उपमहानगरपालिका — सामाजिक सुरक्षा डेस्क"
+    },
+    "address": {
+      "en": "Buddha Chowk, Hetauda-2, Makwanpur",
+      "ne": "बुद्ध चोक, हेटौँडा-२, मकवानपुर"
+    },
+    "hours": {
+      "en": "Sun–Thu: 10:00 AM – 5:00 PM · Fri: 10:00 AM – 3:00 PM",
+      "ne": "आइत–बिही: बिहान १०:०० – बेलुका ५:०० · शुक्र: १०:०० – ३:००"
+    },
+    "phone": "057-520361",
+    "mapUrl": "https://maps.google.com/?q=Hetauda+Sub-Metropolitan+City+Nepal"
+  },
+  {
+    "district": "Parsa",
+    "districtNe": "पर्सा (वीरगञ्ज)",
+    "officeName": {
+      "en": "Birgunj Metropolitan City — Citizen Welfare Desk",
+      "ne": "वीरगञ्ज महानगरपालिका — नागरिक कल्याण डेस्क"
+    },
+    "address": {
+      "en": "Adarsh Nagar, Birgunj-10, Parsa",
+      "ne": "आदर्श नगर, वीरगञ्ज-१०, पर्सा"
+    },
+    "hours": {
+      "en": "Sun–Thu: 10:00 AM – 5:00 PM · Fri: 10:00 AM – 3:00 PM",
+      "ne": "आइत–बिही: बिहान १०:०० – बेलुका ५:०० · शुक्र: १०:०० – ३:००"
+    },
+    "phone": "051-522120",
+    "mapUrl": "https://maps.google.com/?q=Birgunj+Metropolitan+City+Nepal"
+  },
+  {
+    "district": "Dhanusha",
+    "districtNe": "धनुषा (जनकपुर)",
+    "officeName": {
+      "en": "Janakpurdham Sub-Metropolitan City — Social Security Desk",
+      "ne": "जनकपुरधाम उपमहानगरपालिका — सामाजिक सुरक्षा डेस्क"
+    },
+    "address": {
+      "en": "Janak Chowk, Janakpurdham-2, Dhanusha",
+      "ne": "जनक चोक, जनकपुरधाम-२, धनुषा"
+    },
+    "hours": {
+      "en": "Sun–Thu: 10:00 AM – 5:00 PM · Fri: 10:00 AM – 3:00 PM",
+      "ne": "आइत–बिही: बिहान १०:०० – बेलुका ५:०० · शुक्र: १०:०० – ३:००"
+    },
+    "phone": "041-520144",
+    "mapUrl": "https://maps.google.com/?q=Janakpurdham+Sub-Metropolitan+City+Nepal"
+  }
+]

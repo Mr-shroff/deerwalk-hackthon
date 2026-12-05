@@ -1,0 +1,107 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-sans: 'Inter', 'Noto Sans Devanagari', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    --haq-green-dark: #123B32;
+    --haq-green: #21866A;
+    --haq-green-soft: #65A989;
+    --haq-gold: #E8B65C;
+    --haq-bg: #F6F7F2;
+    --haq-card: #FFFFFF;
+    --haq-text: #26332E;
+    --haq-muted: #68766F;
+    --haq-surface: #DCEBE3;
+    --haq-error: #C75B4B;
+    --haq-border: #D9E2DC;
+    --haq-gradient-primary: linear-gradient(120deg, #123B32, #21866A);
+    --haq-gradient-secondary: linear-gradient(120deg, #21866A, #65A989);
+    --haq-gradient-gold: linear-gradient(120deg, #F5D58D, #E8B65C);
+  }
+
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: var(--haq-bg);
+    color: var(--haq-text);
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+    line-height: 1.6;
+  }
+
+  html.big-text-mode {
+    font-size: 18px;
+  }
+
+  @media (min-width: 768px) {
+    html.big-text-mode {
+      font-size: 20px;
+    }
+  }
+
+  *:focus-visible {
+    outline: 2px solid var(--haq-green);
+    outline-offset: 2px;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.haq-gradient-primary {
+  background: linear-gradient(120deg, #123B32, #21866A);
+}
+
+.haq-gradient-secondary {
+  background: linear-gradient(120deg, #21866A, #65A989);
+}
+
+.haq-gradient-gold {
+  background: linear-gradient(120deg, #F5D58D, #E8B65C);
+}
+
+.haq-card {
+  background-color: #FFFFFF;
+  border: 1px solid #DCE3DD;
+  box-shadow: 0 1px 2px rgba(18, 59, 50, 0.04), 0 4px 16px rgba(18, 59, 50, 0.03);
+}
+
+@keyframes haqFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.haq-enter {
+  animation: haqFadeIn 200ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .haq-enter {
+    animation: none;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}

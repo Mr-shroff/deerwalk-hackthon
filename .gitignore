@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+data/*.db
+data/*.db-wal
+data/*.db-shm
+data/.haq_master.key
+data/uploads/
+data/profiles.json
+.aistudio/**/.tempmediaStorage/

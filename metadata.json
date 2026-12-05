@@ -1,0 +1,6 @@
+{
+  "name": "Haq — Nepal Welfare Benefits Finder",
+  "description": "Ask 8 simple questions in Nepali or English to discover every government welfare scheme you qualify for, calculate your annual NPR value, and download pre-filled application forms.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
